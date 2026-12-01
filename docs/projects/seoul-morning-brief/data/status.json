@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "collected_at": "2026-11-30T12:37:59+09:00",
+  "collected_at": "2026-12-01T20:05:15+09:00",
   "timezone": "Asia/Seoul",
   "run_mode": "scheduled",
   "scheduled_time": "07:30",
-  "status": "success",
+  "status": "failed",
   "expected_areas": [
     {
       "name": "교대역",
@@ -19,7 +19,20 @@
       "code": "POI041"
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "area": "교대역",
+      "reason": "API 연결 실패: 재시도 3회 후 중단"
+    },
+    {
+      "area": "고속터미널역",
+      "reason": "API 연결 실패: 재시도 3회 후 중단"
+    },
+    {
+      "area": "양재역",
+      "reason": "API 연결 실패: 재시도 3회 후 중단"
+    }
+  ],
   "source": "https://data.seoul.go.kr/dataList/OA-21285/A/1/datasetView.do",
   "source_name": "서울특별시 서울 열린데이터광장",
   "notes": [
