@@ -1,0 +1,3 @@
+﻿area_name,area_code,collected_at,station_id,name,address,latitude,longitude,use_time,parking_paid,access_status,limit_flag,limit_detail,kind,received_charger_count,charger_count,quality_notes
+교대역,POI018,2026-12-06T12:23:23+09:00,CSCS1049,케이타워(서초구),서울특별시 서초구 서초대로 320,37.494166,127.016447,24시간 이용가능,Y,unrestricted,N,,마트(쇼핑몰),1,1,
+양재역,POI041,2026-12-06T12:23:23+09:00,CV004753,양재역 환승주차장,서울특별시 서초구 강남대로 221,37.4833441,127.0341378,24시간 이용가능,N,unrestricted,N,,환승주차장,18,18,
