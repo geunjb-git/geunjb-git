@@ -1,6 +1,15 @@
 {
   "days": [
     {
+      "date": "2026-12-08",
+      "json": "daily/2026-12-08.json",
+      "csv": "daily/2026-12-08.csv",
+      "parking_csv": "daily/2026-12-08-parking.csv",
+      "charging_stations_csv": "daily/2026-12-08-charging_stations.csv",
+      "chargers_csv": "daily/2026-12-08-chargers.csv",
+      "facility_issues_csv": "daily/2026-12-08-facility_issues.csv"
+    },
+    {
       "date": "2026-12-07",
       "json": "daily/2026-12-07.json",
       "csv": "daily/2026-12-07.csv",
