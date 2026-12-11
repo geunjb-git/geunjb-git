@@ -82,19 +82,6 @@ def summarize(master, renew):
         comparison.append(dict(group=label, users=len(g),
             mean_user_completion_pct=float(g['user_content_completion_rate(%)'].mean()),
             mean_activity_events_30=float(g.total_activity_events_30.mean())))
-    discount3960 = cohort.loc[cohort.first_paid_amount.eq(3960)]
-    days = discount3960.first_payment_date.dt.day
-    period_counts = [int(days.le(10).sum()), int(days.between(11, 20).sum()), int(days.ge(21).sum())]
-    timing = dict(discount3960_users=len(discount3960),
-        discount3960_first_payment_periods=[dict(period=p, users=n, pct=n/len(discount3960)*100)
-            for p, n in zip(['11월 1~10일', '11월 11~20일', '11월 21~30일'], period_counts)],
-        discount3960_first_payment_daily={str(k): int(v) for k, v in discount3960.first_payment_date.dt.strftime('%Y-%m-%d').value_counts().sort_index().items()},
-        both_first_payment_amounts=[dict(paid_amount=int(p), users=int(n))
-            for p, n in cohort.loc[cohort.user_id.isin(both)].first_paid_amount.value_counts().sort_index().items()],
-        both_monthly_daily={str(k): int(v) for k, v in ordered[15920].dt.strftime('%Y-%m-%d').value_counts().sort_index().items()},
-        both_annual_daily={str(k): int(v) for k, v in ordered[79200].dt.strftime('%Y-%m-%d').value_counts().sort_index().items()},
-        monthly_before_annual_users=int((ordered[15920] < ordered[79200]).sum()),
-        both_annual_dec25_to_31_users=int(ordered[79200].dt.day.ge(25).sum()))
     rates = [dict(has_discount=int(flag), users=len(g), renewed_in_source_master=int(g.renewed.sum()),
         source_master_renewal_pct=float(g.renewed.mean()*100)) for flag, g in master.groupby('has_discount')]
     n, r, a = len(cohort), len(renewed), len(annual)
@@ -103,7 +90,7 @@ def summarize(master, renew):
         dict(stage='연간권 기록', users=a, denominator=r, pct=a/r*100)],
         november_discount_comparison=comparison, groups=groups,
         previous_overlapping_groups=previous, before_after=before_after,
-        timing=timing, master_rates=rates,
+        master_rates=rates,
         metric_basis='Original preprocessed CSV columns; original zero values preserved; no feature window redefinition',
         group_membership='Four disjoint groups; monthly then annual customers kept separately',
         audit=dict(cohort_unique_users=n, december_renewed_users=r, annual_record_users=a,
@@ -157,22 +144,6 @@ def save_charts(result, assets_dir='assets'):
     fig.suptitle('월간권 갱신 후 연간권 결제 고객 13명을 별도 분류', fontsize=17)
     fig.supxlabel('원본 CSV 정의·미시작 고객 0 유지 / 관찰 평균 차이이며 인과효과를 뜻하지 않음', fontsize=10)
     fig.savefig(assets/'plan_behavior_exclusive.png', dpi=160)
-    plt.close(fig)
-    fig, axes = plt.subplots(1, 2, figsize=(13, 5), layout='constrained')
-    periods = result['timing']['discount3960_first_payment_periods']
-    bars = axes[0].bar([p['period'] for p in periods], [p['users'] for p in periods], color=['#c7ccd0', '#a6b1a4', '#deb46c'])
-    for b, p in zip(bars, periods):
-        axes[0].text(b.get_x()+b.get_width()/2, p['users']+12, f"{p['users']}명 ({p['pct']:.1f}%)", ha='center')
-    axes[0].set(title='3,960원 첫 결제자 792명 · 11월 유입 시기', ylim=(0, 680), ylabel='고객 수')
-    t = result['timing']
-    for key, label, color in [('both_monthly_daily', '월간권 갱신', '#899ca5'), ('both_annual_daily', '연간권 결제', '#8877a5')]:
-        counts = t[key]
-        days = [int(d[-2:]) for d in counts]
-        offset = -.18 if 'monthly' in key else .18
-        axes[1].bar([d+offset for d in days], list(counts.values()), width=.36, label=label, color=color)
-    axes[1].set(title='두 상품 기록 13명 · 12월 결제 시기', xlabel='12월 일자', ylabel='고객 수', xticks=[10, 15, 20, 25, 30], yticks=[0, 1, 2, 3], ylim=(0, 3.8))
-    axes[1].legend(frameon=False)
-    fig.savefig(assets/'payment_timing.png', dpi=160)
     plt.close(fig)
 
 

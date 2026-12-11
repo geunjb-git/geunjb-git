@@ -26,13 +26,6 @@ subViews.plans = {
   </tbody></table></div><p class="sub-change">13명 분리 전후 연간권 집단 완주율<br><strong>40.31% → 41.46% <small>(+1.15%p)</small></strong></p>`,
   note: '활동일수는 원본 30일 지표, 콘텐츠는 시작 콘텐츠 수, 완주율은 고객별 비율 평균입니다. ‘연간권만’은 12월 기록 기준이며 11월 최초 상품은 월간권입니다. 콘텐츠 미시작 고객의 원본 0을 포함했습니다.'
 };
-subViews.timing = {
-  html: `<h3 class="chart-title">할인 유입은 11월 말에 집중</h3><p class="chart-subtitle">3,960원 첫 결제자 792명의 유입 시기</p>
-  <div class="sub-periods"><div><span>11월 1~10일</span><strong>0명</strong></div><div><span>11월 11~20일</span><strong>203명</strong></div><div class="sub-late"><span>11월 21~30일</span><strong>589명</strong><small>74.4%</small></div></div>
-  <h4 class="sub-timeline-title">두 상품 기록 13명의 결제 순서</h4><ol class="sub-timeline"><li><b>11월 할인 유입</b><span>3,960원 12명 · 12,736원 1명</span></li><li><b>12월 월간권 갱신</b><span>12월 10~30일</span></li><li><b>이후 연간권 결제</b><span>13명 중 11명은 12월 25~31일</span></li></ol>`,
-  note: '할인 유입 전체 797명 중 3,960원 첫 결제자는 792명입니다. 13명 전원의 월간권→연간권 결제 순서를 확인했습니다. 연간권 결제 나머지 2명은 12월 16일·20일이며, 79,200원도 할인 가격입니다.'
-};
-
 function showSubscription(view){
   subChart.innerHTML=subViews[view].html; subNote.textContent=subViews[view].note;
   subButtons.forEach(b=>{const active=b.dataset.view===view;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));});
