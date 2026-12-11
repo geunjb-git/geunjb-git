@@ -15,6 +15,24 @@ const subViews = {
     note:'원본 user_content_completion_rate(%) 기준입니다. 정상가·할인 집단의 관측 차이이며, 할인이 완주율을 높였다는 인과효과를 뜻하지 않습니다.'
   }
 };
+
+subViews.plans = {
+  html: `<h3 class="chart-title">13명을 분리해도 행동 차이 방향은 유지</h3><p class="chart-subtitle">12월 갱신 기록 기준 · 각 고객을 한 번씩 집계</p>
+  <div class="sub-table-wrap"><table class="sub-table"><thead><tr><th scope="col">집단</th><th scope="col">고객</th><th scope="col">활동일수</th><th scope="col">콘텐츠</th><th scope="col">완주율</th></tr></thead><tbody>
+  <tr><th scope="row">갱신 기록 없음</th><td>429명</td><td>6.30일</td><td>4.26개</td><td>27.46%</td></tr>
+  <tr><th scope="row">월간권만</th><td>232명</td><td>6.48일</td><td>5.15개</td><td>28.58%</td></tr>
+  <tr class="sub-annual"><th scope="row">연간권만</th><td>123명</td><td>11.31일</td><td>11.46개</td><td>41.46%</td></tr>
+  <tr class="sub-sequential"><th scope="row">월간권 갱신 후<br>연간권 결제</th><td>13명</td><td>10.69일</td><td>9.38개</td><td>29.43%</td></tr>
+  </tbody></table></div><p class="sub-change">13명 분리 전후 연간권 집단 완주율<br><strong>40.31% → 41.46% <small>(+1.15%p)</small></strong></p>`,
+  note: '활동일수는 원본 30일 지표, 콘텐츠는 시작 콘텐츠 수, 완주율은 고객별 비율 평균입니다. ‘연간권만’은 12월 기록 기준이며 11월 최초 상품은 월간권입니다. 콘텐츠 미시작 고객의 원본 0을 포함했습니다.'
+};
+subViews.timing = {
+  html: `<h3 class="chart-title">할인 유입은 11월 말에 집중</h3><p class="chart-subtitle">3,960원 첫 결제자 792명의 유입 시기</p>
+  <div class="sub-periods"><div><span>11월 1~10일</span><strong>0명</strong></div><div><span>11월 11~20일</span><strong>203명</strong></div><div class="sub-late"><span>11월 21~30일</span><strong>589명</strong><small>74.4%</small></div></div>
+  <h4 class="sub-timeline-title">두 상품 기록 13명의 결제 순서</h4><ol class="sub-timeline"><li><b>11월 할인 유입</b><span>3,960원 12명 · 12,736원 1명</span></li><li><b>12월 월간권 갱신</b><span>12월 10~30일</span></li><li><b>이후 연간권 결제</b><span>13명 중 11명은 12월 25~31일</span></li></ol>`,
+  note: '할인 유입 전체 797명 중 3,960원 첫 결제자는 792명입니다. 13명 전원의 월간권→연간권 결제 순서를 확인했습니다. 연간권 결제 나머지 2명은 12월 16일·20일이며, 79,200원도 할인 가격입니다.'
+};
+
 function showSubscription(view){
   subChart.innerHTML=subViews[view].html; subNote.textContent=subViews[view].note;
   subButtons.forEach(b=>{const active=b.dataset.view===view;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));});

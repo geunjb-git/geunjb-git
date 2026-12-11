@@ -39,23 +39,222 @@
       "users": 429,
       "mean_start_content_unique": 4.261072261072261,
       "mean_active_days_30": 6.298368298368298,
-      "mean_user_completion_pct": 27.461165501165503
+      "mean_user_completion_pct": 27.461165501165503,
+      "mean_activity_events_30": 406.7878787878788,
+      "mean_days_since_last_activity": 12.466200466200466
     },
+    {
+      "group": "월간권만",
+      "users": 232,
+      "mean_start_content_unique": 5.150862068965517,
+      "mean_active_days_30": 6.482758620689655,
+      "mean_user_completion_pct": 28.578577586206897,
+      "mean_activity_events_30": 421.7284482758621,
+      "mean_days_since_last_activity": 10.068965517241379
+    },
+    {
+      "group": "연간권만",
+      "users": 123,
+      "mean_start_content_unique": 11.455284552845528,
+      "mean_active_days_30": 11.308943089430894,
+      "mean_user_completion_pct": 41.45975609756098,
+      "mean_activity_events_30": 620.2439024390244,
+      "mean_days_since_last_activity": 5.227642276422764
+    },
+    {
+      "group": "월간권 갱신 후 연간권 결제",
+      "users": 13,
+      "mean_start_content_unique": 9.384615384615385,
+      "mean_active_days_30": 10.692307692307692,
+      "mean_user_completion_pct": 29.433846153846154,
+      "mean_activity_events_30": 466.84615384615387,
+      "mean_days_since_last_activity": 12.153846153846153
+    }
+  ],
+  "previous_overlapping_groups": [
     {
       "group": "월간권 기록 있음",
       "users": 245,
       "mean_start_content_unique": 5.375510204081633,
       "mean_active_days_30": 6.706122448979592,
-      "mean_user_completion_pct": 28.623959183673474
+      "mean_user_completion_pct": 28.623959183673474,
+      "mean_activity_events_30": 424.1224489795918,
+      "mean_days_since_last_activity": 10.179591836734694
     },
     {
       "group": "연간권 기록 있음",
       "users": 136,
       "mean_start_content_unique": 11.257352941176471,
       "mean_active_days_30": 11.25,
-      "mean_user_completion_pct": 40.310220588235296
+      "mean_user_completion_pct": 40.310220588235296,
+      "mean_activity_events_30": 605.5808823529412,
+      "mean_days_since_last_activity": 5.889705882352941
     }
   ],
+  "before_after": [
+    {
+      "group": "월간권만",
+      "metric": "mean_start_content_unique",
+      "old_users": 245,
+      "new_users": 232,
+      "before": 5.375510204081633,
+      "after": 5.150862068965517,
+      "delta": -0.2246481351161158
+    },
+    {
+      "group": "월간권만",
+      "metric": "mean_active_days_30",
+      "old_users": 245,
+      "new_users": 232,
+      "before": 6.706122448979592,
+      "after": 6.482758620689655,
+      "delta": -0.22336382828993706
+    },
+    {
+      "group": "월간권만",
+      "metric": "mean_user_completion_pct",
+      "old_users": 245,
+      "new_users": 232,
+      "before": 28.623959183673474,
+      "after": 28.578577586206897,
+      "delta": -0.04538159746657655
+    },
+    {
+      "group": "월간권만",
+      "metric": "mean_activity_events_30",
+      "old_users": 245,
+      "new_users": 232,
+      "before": 424.1224489795918,
+      "after": 421.7284482758621,
+      "delta": -2.3940007037297164
+    },
+    {
+      "group": "월간권만",
+      "metric": "mean_days_since_last_activity",
+      "old_users": 245,
+      "new_users": 232,
+      "before": 10.179591836734694,
+      "after": 10.068965517241379,
+      "delta": -0.11062631949331525
+    },
+    {
+      "group": "연간권만",
+      "metric": "mean_start_content_unique",
+      "old_users": 136,
+      "new_users": 123,
+      "before": 11.257352941176471,
+      "after": 11.455284552845528,
+      "delta": 0.19793161166905726
+    },
+    {
+      "group": "연간권만",
+      "metric": "mean_active_days_30",
+      "old_users": 136,
+      "new_users": 123,
+      "before": 11.25,
+      "after": 11.308943089430894,
+      "delta": 0.05894308943089399
+    },
+    {
+      "group": "연간권만",
+      "metric": "mean_user_completion_pct",
+      "old_users": 136,
+      "new_users": 123,
+      "before": 40.310220588235296,
+      "after": 41.45975609756098,
+      "delta": 1.1495355093256805
+    },
+    {
+      "group": "연간권만",
+      "metric": "mean_activity_events_30",
+      "old_users": 136,
+      "new_users": 123,
+      "before": 605.5808823529412,
+      "after": 620.2439024390244,
+      "delta": 14.66302008608318
+    },
+    {
+      "group": "연간권만",
+      "metric": "mean_days_since_last_activity",
+      "old_users": 136,
+      "new_users": 123,
+      "before": 5.889705882352941,
+      "after": 5.227642276422764,
+      "delta": -0.662063605930177
+    }
+  ],
+  "timing": {
+    "discount3960_users": 792,
+    "discount3960_first_payment_periods": [
+      {
+        "period": "11월 1~10일",
+        "users": 0,
+        "pct": 0.0
+      },
+      {
+        "period": "11월 11~20일",
+        "users": 203,
+        "pct": 25.63131313131313
+      },
+      {
+        "period": "11월 21~30일",
+        "users": 589,
+        "pct": 74.36868686868688
+      }
+    ],
+    "discount3960_first_payment_daily": {
+      "2022-11-13": 5,
+      "2022-11-14": 23,
+      "2022-11-15": 31,
+      "2022-11-16": 36,
+      "2022-11-17": 34,
+      "2022-11-18": 22,
+      "2022-11-19": 28,
+      "2022-11-20": 24,
+      "2022-11-21": 32,
+      "2022-11-22": 35,
+      "2022-11-23": 36,
+      "2022-11-24": 23,
+      "2022-11-25": 25,
+      "2022-11-26": 26,
+      "2022-11-27": 29,
+      "2022-11-28": 54,
+      "2022-11-29": 80,
+      "2022-11-30": 249
+    },
+    "both_first_payment_amounts": [
+      {
+        "paid_amount": 3960,
+        "users": 12
+      },
+      {
+        "paid_amount": 12736,
+        "users": 1
+      }
+    ],
+    "both_monthly_daily": {
+      "2022-12-10": 1,
+      "2022-12-14": 1,
+      "2022-12-15": 1,
+      "2022-12-16": 1,
+      "2022-12-18": 2,
+      "2022-12-26": 1,
+      "2022-12-28": 1,
+      "2022-12-29": 2,
+      "2022-12-30": 3
+    },
+    "both_annual_daily": {
+      "2022-12-16": 1,
+      "2022-12-20": 1,
+      "2022-12-25": 1,
+      "2022-12-26": 2,
+      "2022-12-29": 3,
+      "2022-12-30": 3,
+      "2022-12-31": 2
+    },
+    "monthly_before_annual_users": 13,
+    "both_annual_dec25_to_31_users": 11
+  },
   "master_rates": [
     {
       "has_discount": 0,
@@ -70,14 +269,18 @@
       "source_master_renewal_pct": 53.11778290993071
     }
   ],
-  "metric_basis": "Original preprocessed CSV columns; no raw-log feature redefinition",
-  "group_membership": "Monthly and annual record groups overlap; not a partition",
+  "metric_basis": "Original preprocessed CSV columns; original zero values preserved; no feature window redefinition",
+  "group_membership": "Four disjoint groups; monthly then annual customers kept separately",
   "audit": {
     "cohort_unique_users": 797,
     "december_renewed_users": 368,
     "annual_record_users": 136,
     "monthly_record_users": 245,
-    "customers_with_both_dec_plans": 13
+    "customers_with_both_dec_plans": 13,
+    "both_monthly_before_annual": 13,
+    "exclusive_group_total": 797,
+    "partition_disjoint": true,
+    "weighted_means_reconciled": true
   },
   "annual_share_of_all_discount_pct": 17.063989962358846
 }

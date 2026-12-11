@@ -66,19 +66,19 @@
       <div class="project-layout">
         <div class="project-copy"><h2 id="sub-title">할인 고객의<br>다음 결제를 들여다보다</h2><p class="project-lead">할인으로 유입된 고객은<br>가격에만 민감한 고객이었을까?</p>
           <dl class="facts"><div><dt>대상</dt><dd>2022년 11월 할인 유입 고객 797명</dd></div><div><dt>확인</dt><dd>12월 갱신 · 연간권 기록 · 학습 행동</dd></div><div><dt>도구</dt><dd>Python · pandas · matplotlib</dd></div></dl>
-          <div class="takeaway"><span class="label">발견한 점</span><p>갱신자 368명 중 136명에게 연간권 기록이 있었습니다. 할인 고객의 평균 완주율은 정상가보다 높았고, 연간권 고객은 활동성과 콘텐츠 다양성이 높게 나타났습니다.</p></div>
+          <div class="takeaway"><span class="label">발견한 점</span><p>갱신자 368명 중 연간권 기록은 136명이었습니다. 월간권 갱신 후 연간권을 결제한 13명을 분리해도, 연간권만 기록된 123명의 활동일수·콘텐츠 수·완주율 평균이 더 높았습니다.</p></div>
           <div class="next-step"><span class="label">다음 액션</span><p>활동이 이어지는 고객에게 연간권을 안내하고, 비교 실험으로 전환 효과를 확인하는 방안을 제안했습니다.</p></div>
           <div class="project-links"><a class="text-link" href="files/subscription-retention.pdf" target="_blank" rel="noopener noreferrer">발표자료 PDF <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/geunjb-git/geunjb-git/blob/main/projects/subscription-retention-analysis/subscription_retention_analysis.ipynb" target="_blank" rel="noopener noreferrer">분석 노트북 <span aria-hidden="true">↗</span></a></div>
         </div>
         <div class="project-visual">
           <div class="chart-panel">
-            <div class="chart-controls" role="group" aria-label="구독서비스 분석 그래프 선택"><button type="button" class="active" data-view="funnel" aria-pressed="true">갱신 흐름</button><button type="button" data-view="learning" aria-pressed="false">학습 참여</button></div>
+            <div class="chart-controls" role="group" aria-label="구독서비스 분석 그래프 선택"><button type="button" class="active" data-view="funnel" aria-pressed="true">갱신 흐름</button><button type="button" data-view="learning" aria-pressed="false">학습 참여</button><button type="button" data-view="plans" aria-pressed="false">결제 경로별 행동</button><button type="button" data-view="timing" aria-pressed="false">결제 시기</button></div>
             <div id="subscription-chart" aria-live="polite"></div>
           </div>
           <p class="chart-note" id="subscription-note">연간권 비중의 분모는 12월 갱신자 368명입니다. 연간권 기록은 12월 해당 상품의 갱신 기록이 한 번 이상 있는 고객을 뜻합니다.</p>
         </div>
       </div>
-      <div class="project-footnote"><span>해석의 범위</span><p>관측한 행동 차이는 인과효과나 실제 CRM 실행 성과를 뜻하지 않습니다. 행동 지표는 원본 전처리 CSV 정의를 유지했습니다.</p><a href="https://github.com/geunjb-git/geunjb-git/blob/main/projects/subscription-retention-analysis/metric_notes.md" target="_blank" rel="noopener noreferrer">지표 기준 보기 ↗</a></div>
+      <div class="project-footnote"><span>해석의 범위</span><p>관측한 행동 차이는 인과효과나 실제 CRM 실행 성과를 뜻하지 않습니다. 행동 지표는 원본 CSV 정의와 미시작 고객의 0을 유지했습니다. 12월 갱신 기록 기준으로 고객을 네 집단에 한 번씩 분류했습니다.</p><a href="https://github.com/geunjb-git/geunjb-git/blob/main/projects/subscription-retention-analysis/metric_notes.md" target="_blank" rel="noopener noreferrer">지표 기준 보기 ↗</a></div>
     </div>
   </section>
 

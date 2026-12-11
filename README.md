@@ -14,7 +14,7 @@
 |---|---|---|
 | [서울 상권 매출성과 분석](projects/seoul-commercial-analysis/README.md) | 유동량 대비 매출성과가 높은 상권은 무엇이 다를까? | 개인 수행 · 원본 7종 통합 · 1,558개 상권 비교 · 대시보드 |
 | [공유오피스 결제율 하락 분석](projects/office-payment-analysis/README.md) | 방문·이용 행동으로 결제율 하락을 설명할 수 있을까? | 2인 전 과정 공동 수행 · 873명 분석 · 투표·실험·CRM 제안 |
-| [할인 유입 고객 재구독 분석](projects/subscription-retention-analysis/README.md) | 할인 유입 고객은 어떤 행동을 보이며 재구독할까? | 개인 수행 · 고객 단위 로그 집계 · 갱신·연간권 전환 분석 |
+| [할인 유입 고객 재구독 분석](projects/subscription-retention-analysis/README.md) | 할인 유입 고객은 어떤 행동을 보이며 재구독할까? | 개인 수행 · 결제 경로별 행동 비교 · 순차 결제 13명 분리 · 결제 시기 확인 |
 
 [서울 상권 분석 코드](https://github.com/geunjb-git/seoul-commercial-analysis) · [서울 상권 대시보드](https://datastudio.google.com/reporting/d8b2094c-6cb4-46ab-b319-6d493e19e47f)
 
@@ -33,4 +33,3 @@ AI 초기 분류 결과를 문맥에 맞게 검토·수정한 팀 프로젝트 �
 ## 교육
 
 코드잇 AI 활용 데이터 분석가 부트캠프 수료 · 2026.03~2026.10
-
