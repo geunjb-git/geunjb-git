@@ -1,0 +1,4 @@
+﻿area_name,area_code,collected_at,population_time,congestion,population_min,population_max,traffic_time,traffic_status,traffic_speed_kmh,weather_time,temperature_c,humidity_pct,precipitation_type,precipitation_message,pm25,pm25_status,quality_notes
+교대역,POI018,2026-12-12T20:55:47+09:00,2026-12-12 20:25,여유,10000,12000,2026-12-12 20:55,서행,23,2026-12-12 20:50,5.3,58,없음,비 또는 눈 소식이 없어요.,28,보통,
+고속터미널역,POI017,2026-12-12T20:55:47+09:00,2026-12-12 20:25,여유,10000,12000,2026-12-12 20:55,서행,22,2026-12-12 20:50,3.3,82,없음,비 또는 눈 소식이 없어요.,28,보통,
+양재역,POI041,2026-12-12T20:55:47+09:00,2026-12-12 20:25,여유,9000,9500,2026-12-12 20:55,원활,26,2026-12-12 20:50,5.3,58,없음,비 또는 눈 소식이 없어요.,28,보통,
