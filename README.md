@@ -12,7 +12,7 @@
 
 | 프로젝트 | 확인한 질문 | 수행 범위 |
 |---|---|---|
-| [서울 상권 매출성과 분석](projects/seoul-commercial-analysis/README.md) | 유동량 대비 매출성과가 높은 상권은 무엇이 다를까? | 개인 수행 · 원본 7종 통합 · 1,558개 상권 비교 · 대시보드 |
+| [서울 관광특구 매출 분석](projects/seoul-commercial-analysis/README.md) | 관광특구의 유동량 대비 매출과 커피·음료 거래는 어떻게 다를까? | 개인 수행 · 1,558개 상권 → 관광특구 6곳 · 커피·음료 점포당 거래건수 3.52배 차이 |
 | [공유오피스 결제율 하락 분석](projects/office-payment-analysis/README.md) | 방문·이용 행동으로 결제율 하락을 설명할 수 있을까? | 2인 전 과정 공동 수행 · 873명 분석 · 투표·실험·CRM 제안 |
 | [할인 유입 고객 재구독 분석](projects/subscription-retention-analysis/README.md) | 할인 유입 고객은 어떤 행동을 보이며 재구독할까? | 개인 수행 · 결제 경로별 행동 비교 · 순차 결제 13명 분리 · 집계 기준 검증 |
 
