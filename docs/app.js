@@ -5,10 +5,10 @@ const subNote = document.querySelector('#subscription-note');
 const subButtons = document.querySelectorAll('[data-view]');
 const subViews = {
   funnel: {
-    html: `<h3 class="chart-title">11월 할인 유입 고객의 12월 갱신</h3><p class="chart-subtitle">고객 수 · 중복 고객을 제거한 집계</p><div class="funnel-rows">${[
-      ['11월 할인 유입',797,100],['12월 갱신 기록',368,368/797*100],['연간권 기록',136,136/797*100]
+    html: `<h3 class="chart-title">12월 갱신 고객의 결제 경로</h3><p class="chart-subtitle">갱신 고객 368명 기준 · 한 사람당 한 집단</p><div class="funnel-rows">${[
+      ['월간권만',232,232/368*100],['연간권만',123,123/368*100],['월간권 갱신 후 연간권 결제',13,13/368*100]
     ].map(([label,n,p])=>`<div class="funnel-row"><div class="funnel-caption"><span>${label}</span><strong>${n}<small>명</small></strong></div><div class="funnel-track" aria-hidden="true"><span style="--value:${p}%"></span></div></div>`).join('')}</div><p class="chart-highlight">갱신자 368명 중 연간권 기록 136명 <strong>37.0%</strong></p>`,
-    note:'연간권 비중의 분모는 12월 갱신자 368명입니다. 연간권 기록은 12월 해당 상품의 갱신 기록이 한 번 이상 있는 고객을 뜻합니다.'
+    note:'11월 할인 유입 797명 중 12월 갱신 고객은 368명입니다. 연간권을 결제한 136명은 연간권만 결제한 123명과 월간권 갱신 후 연간권을 결제한 13명의 합계입니다.'
   },
   learning: {
     html: `<h3 class="chart-title">할인 유입 고객의 콘텐츠 완주율</h3><p class="chart-subtitle">2022년 11월 첫 결제 · 15,920원 플랜 · 고객별 비율의 평균</p><div class="learning-bars" role="img" aria-label="정상가 고객 89명의 평균 완주율 14.2%, 할인 고객 797명의 평균 완주율 30.0%"><div class="learning-bar"><b>14.2%</b><span style="--height:56.8px"></span></div><div class="learning-bar"><b>30.0%</b><span style="--height:120px"></span></div></div><div class="learning-labels"><div>정상가 고객<small>89명</small></div><div>할인 유입 고객<small>797명</small></div></div><p class="learning-explainer">원본 전처리 CSV의 고객별 완주율을 평균했습니다. 시작 콘텐츠가 없는 고객도 원본의 0 값을 유지했습니다.</p>`,

@@ -11,7 +11,7 @@
   <title>정봉근 · Data Analyst Portfolio</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'%3E%3Crect width='80' height='80' rx='20' fill='%231f5146'/%3E%3Ctext x='40' y='54' font-family='Arial' font-size='42' text-anchor='middle' fill='white'%3EB%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css">
-  <script src="app.js" defer></script>
+  <script src="app.js?v=renewal-groups-1" defer></script>
 <style>
 .merchant-case{margin:0 auto 58px;padding:27px 30px;border:1px solid #ccd7cb;background:#edf2e8;display:flex;align-items:center;justify-content:space-between;gap:28px}
 .merchant-case .case-label{font-size:10px;letter-spacing:.12em;font-weight:800;color:#215344}
@@ -40,9 +40,9 @@
       <div class="evidence-top"><span>SELECTED INSIGHT / 01</span><span class="tiny-dot" aria-hidden="true"></span></div>
       <p class="evidence-question">할인으로 들어온 고객은<br>어떤 선택을 했을까?</p>
       <div class="big-rate">37.0<span>%</span></div>
-      <p class="rate-description">12월 갱신자 중 연간권 기록 비중</p>
-      <div class="mini-funnel"><div><span>11월 할인 유입</span><div class="bar" style="--bar:100%"></div><b>797<small>명</small></b></div><div><span>12월 갱신</span><div class="bar" style="--bar:46.173%"></div><b>368<small>명</small></b></div><div class="annual"><span>연간권 기록</span><div class="bar" style="--bar:17.064%"></div><b>136<small>명</small></b></div></div>
-      <p class="evidence-source">2022년 11월 할인 유입 코호트 · 개인 프로젝트</p>
+      <p class="rate-description">12월 갱신자 368명 중 연간권 결제 비중</p>
+      <div class="mini-funnel"><div><span>월간권만</span><div class="bar" style="--bar:63.04%"></div><b>232<small>명</small></b></div><div><span>연간권만</span><div class="bar" style="--bar:33.42%"></div><b>123<small>명</small></b></div><div><span>월간권 → 연간권</span><div class="bar" style="--bar:3.53%"></div><b>13<small>명</small></b></div></div>
+      <p class="evidence-source">11월 할인 유입 797명 기준 · 연간권 결제 136명 = 123명 + 13명</p>
     </div>
   </section>
 
@@ -72,10 +72,10 @@
         </div>
         <div class="project-visual">
           <div class="chart-panel">
-            <div class="chart-controls" role="group" aria-label="구독서비스 분석 그래프 선택"><button type="button" class="active" data-view="funnel" aria-pressed="true">갱신 흐름</button><button type="button" data-view="learning" aria-pressed="false">학습 참여</button><button type="button" data-view="plans" aria-pressed="false">결제 경로별 행동</button></div>
+            <div class="chart-controls" role="group" aria-label="구독서비스 분석 그래프 선택"><button type="button" class="active" data-view="funnel" aria-pressed="true">12월 갱신 유형</button><button type="button" data-view="learning" aria-pressed="false">학습 참여</button><button type="button" data-view="plans" aria-pressed="false">결제 경로별 행동</button></div>
             <div id="subscription-chart" aria-live="polite"></div>
           </div>
-          <p class="chart-note" id="subscription-note">연간권 비중의 분모는 12월 갱신자 368명입니다. 연간권 기록은 12월 해당 상품의 갱신 기록이 한 번 이상 있는 고객을 뜻합니다.</p>
+          <p class="chart-note" id="subscription-note">11월 할인 유입 797명 중 12월 갱신 고객은 368명입니다. 연간권을 결제한 136명은 연간권만 결제한 123명과 월간권 갱신 후 연간권을 결제한 13명의 합계입니다.</p>
         </div>
       </div>
       <div class="project-footnote"><span>해석의 범위</span><p>관측한 행동 차이는 인과효과나 실제 CRM 실행 성과를 뜻하지 않습니다. 행동 지표는 원본 CSV 정의와 미시작 고객의 0을 유지했습니다. 12월 갱신 기록 기준으로 고객을 네 집단에 한 번씩 분류했습니다.</p><a href="https://github.com/geunjb-git/geunjb-git/blob/main/projects/subscription-retention-analysis/metric_notes.md" target="_blank" rel="noopener noreferrer">지표 기준 보기 ↗</a></div>
