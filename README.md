@@ -1,6 +1,6 @@
 # 정봉근
 
-### [웹 포트폴리오에서 세 프로젝트 살펴보기 ↗](https://geunjb-git.github.io/geunjb-git/)
+### [웹 포트폴리오에서 네 프로젝트 살펴보기 ↗](https://geunjb-git.github.io/geunjb-git/)
 
 고객 행동과 결제 데이터를 분석하고, 다음에 확인할 질문과 액션을 정리합니다.
 
@@ -15,6 +15,7 @@
 | [서울 관광특구 매출 분석](projects/seoul-commercial-analysis/README.md) | 관광특구의 유동량 대비 매출과 커피·음료 거래는 어떻게 다를까? | 개인 수행 · 1,558개 상권 → 관광특구 6곳 · 커피·음료 점포당 거래건수 3.52배 차이 |
 | [공유오피스 결제율 하락 분석](projects/office-payment-analysis/README.md) | 방문·이용 행동으로 결제율 하락을 설명할 수 있을까? | 2인 전 과정 공동 수행 · 873명 분석 · 투표·실험·CRM 제안 |
 | [할인 유입 고객 재구독 분석](projects/subscription-retention-analysis/README.md) | 할인 유입 고객은 어떤 행동을 보이며 재구독할까? | 개인 수행 · 결제 경로별 행동 비교 · 순차 결제 13명 분리 · 집계 기준 검증 |
+| [겔 마스크 고객 리뷰 분석](projects/gel-mask-review-analysis/README.md) | 착용 전 불편을 줄일 제품 개선 기회는 무엇일까? | 개인 기획·해석 및 AI 협업 · 겔 마스크 10종, 후기 19,015건 · 개선 시안 및 비교 검증안 제안 |
 
 [서울 상권 분석 코드](https://github.com/geunjb-git/seoul-commercial-analysis) · [서울 상권 대시보드](https://datastudio.google.com/reporting/d8b2094c-6cb4-46ab-b319-6d493e19e47f)
 
